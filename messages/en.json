@@ -1,0 +1,45 @@
+{
+    "HomePage": {
+      "title": "Hello world!",
+      "about": "Go to the about page",
+      "goldenAlbums": "Golden Albums"
+    },
+    "Navbar": {
+        "Home": "Home",
+        "Shop": "Shop",
+        "About": "About"
+    },
+    "About": {
+        "About": "About",
+        "contactMe": "Contact me",
+        "lastname": "lastname",
+        "firstname": "firstname",
+        "email": "email",
+        "message": "message",
+        "subject": "subject",
+        "Submit": "Submit",
+        "messagePlaceholder": "enter your question or message",
+        "aboutApp": "Discover the greatest musical albums of all time with our cutting-edge app built using <strong>Next.js 15</strong>. This app leverages the power of <strong>Server Components</strong> to deliver lightning-fast performance and seamless user experiences. With <strong>Internationalization (i18n)</strong> powered by <strong>next-intl</strong>, music lovers from around the world can explore and enjoy content in their preferred language, making the app truly global and accessible.",
+        "keyFeatures": "Key features include:",
+        "featureOne": "<strong>Dynamic Server-Side Rendering (SSR)</strong>: Ensures fast loading and up-to-date content for every user.",
+        "featureTwo": "<strong>Email Integration</strong>: Users can share their favorite albums or receive updates via our <strong>send mail</strong> functionality.",
+        "featureThree": "<strong>Modern UI</strong>: A sleek and responsive design powered by <strong>React</strong> and the latest Next.js features.",
+        "featureFour": "<strong>Interactive Experience</strong>: Explore curated lists, album details, and artist bios with smooth navigation.",
+        "appDescription": "App Description"
+    },
+    "productList": {
+        "Details": "View Detail",
+        "Amazon Link": "Amazon Link"
+    },
+    "productDetails": {
+        "Amazon Link": "Amazon Link"
+    },
+    "albumDetails": {
+        "Released": "Released:",
+        "Recorded": "Recorded:",
+        "Studio": "Studio:",
+        "Genre": "Genre:",
+        "Length": "Length:",
+        "Producer": "Producer:"
+    }
+}

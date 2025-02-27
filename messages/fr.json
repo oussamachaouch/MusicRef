@@ -1,0 +1,46 @@
+{
+    "HomePage": {
+      "title": "Bonjour!",
+      "about": "vers page à propos",
+      "goldenAlbums": "Albums d'or"
+    },
+    "Navbar": {
+        "Home": "Accueil",
+        "Shop": "Boutique",
+        "About": "À propos"
+    },
+    "About": {
+        "About": "À propos",
+        "contactMe": "Contactez moi",
+        "lastname": "nom de famille",
+        "firstname": "prénom",
+        "email": "email",
+        "message": "message",
+        "subject": "sujet",
+        "Submit": "Soumettre",
+        "messagePlaceholder": "enter votre question ou message",
+        "aboutApp": "Découvrez les plus grands albums musicaux de tous les temps avec notre application innovante développée avec <strong>Next.js 15</strong>. Cette application tire parti des <strong>composants serveur</strong> pour offrir des performances ultra-rapides et une expérience utilisateur fluide. Grâce à <strong>l'internationalisation (i18n)</strong> gérée par <strong>next-intl</strong>, les amateurs de musique du monde entier peuvent explorer et profiter du contenu dans leur langue préférée, rendant l'application véritablement globale et accessible.",
+        "keyFeatures": "Les principales fonctionnalités incluent :",
+        "featureOne": "<strong>Rendu dynamique côté serveur (SSR)</strong> : Garantit un chargement rapide et un contenu à jour pour chaque utilisateur.",
+        "featureTwo": "<strong>Intégration d'e-mails</strong> : Les utilisateurs peuvent partager leurs albums préférés ou recevoir des mises à jour via notre fonctionnalité <strong>d'envoi d'e-mails</strong>.",
+        "featureThree": "<strong>Interface moderne</strong> : Un design élégant et réactif propulsé par <strong>React</strong> et les dernières fonctionnalités de Next.js.",
+        "featureFour": "<strong>Expérience interactive</strong> : Explorez des listes curatées, des détails d'albums et des biographies d'artistes avec une navigation fluide.",
+        "appDescription": "Description de l'application"
+    },
+    "productList": {
+        "Details": "Voir Détail",
+        "Amazon Link": "Lien Amazon"
+    },
+    "productDetails": {
+        "Amazon Link": "Lien Amazon"
+    },
+    "albumDetails": {
+        "Released": "Libéré:",
+        "Recorded": "Enregistré:",
+        "Studio": "Studio:",
+        "Genre": "Genre:",
+        "Length": "Longueur:",
+        "Producer": "Producteur:"
+    }
+}
+
