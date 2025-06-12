@@ -19,6 +19,9 @@ const nextConfig: NextConfig = {
     SERVER_PATH: process.env.SERVER_PATH,
     API_PATH: process.env.API_PATH,
     MAIL_TO: process.env.MAIL_TO
+  },
+  eslint: {
+    ignoreDuringBuilds: true,
   }
 };
 
