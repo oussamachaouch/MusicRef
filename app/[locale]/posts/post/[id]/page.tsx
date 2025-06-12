@@ -1,9 +1,9 @@
 import PostDetails from '@/app/[locale]/components/postDetails';
 import Loading from '@/app/[locale]/loading';
-import React, { use , Suspense } from 'react'
+import React, { Suspense } from 'react'
 
-const page = ({params}:{params: Promise<{id:string}>}) => {
-    const { id } =  use(params);
+const Page = ({params}:{params: {id:string}}) => {
+    const { id } =  params;
     return (
         <>
             <div>Post Detail</div>
@@ -14,4 +14,4 @@ const page = ({params}:{params: Promise<{id:string}>}) => {
     )
 }
 
-export default page;
+export default Page;

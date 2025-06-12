@@ -3,7 +3,7 @@ import ProductList from '@/app/[locale]/components/productList';
 import Loading from '@/app/[locale]/loading';
 import { useLocale } from 'next-intl';
 
-const page = () => {
+const Page = () => {
   //await new Promise((resolve) => setTimeout(resolve, 12000));
   const locale = useLocale();
   return (
@@ -28,4 +28,4 @@ const page = () => {
   )
 }
 
-export default page
+export default Page

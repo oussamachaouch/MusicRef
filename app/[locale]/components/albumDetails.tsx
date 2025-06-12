@@ -2,7 +2,7 @@ import React from 'react';
 import Image from "next/image";
 import { getTranslations } from 'next-intl/server';
 
-const AlbumDetails = async ({id}: any) => {
+const AlbumDetails = async ({id}: {id: string}) => {
     const response = await fetch(`${process.env.SERVER_PATH}/${process.env.API_PATH}/albums/${id}`);
     const album = await response.json();
     const t = await getTranslations('albumDetails');

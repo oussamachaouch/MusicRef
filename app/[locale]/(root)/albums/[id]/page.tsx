@@ -1,9 +1,9 @@
 import AlbumDetails from '@/app/[locale]/components/albumDetails';
 import Loading from '@/app/[locale]/loading';
-import React, { use , Suspense } from 'react'
+import React, { Suspense } from 'react'
 
-const page = ({params}:{params: Promise<{id:string}>}) => {
-    const { id } =  use(params);
+const Page = async ({params}:{params: {id:string}}) => {
+    const { id } =  await params;
     return (
         <>
             <Suspense fallback={<Loading />}>
@@ -13,4 +13,4 @@ const page = ({params}:{params: Promise<{id:string}>}) => {
     )
 }
 
-export default page;
+export default Page;

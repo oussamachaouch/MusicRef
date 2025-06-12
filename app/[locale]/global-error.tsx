@@ -1,8 +1,6 @@
 'use client' // Error boundaries must be Client Components
  
-export default function GlobalError({
-  error,
-}: {
+export default function GlobalError({}: {
   error: Error & { digest?: string }
 }) {
   return (

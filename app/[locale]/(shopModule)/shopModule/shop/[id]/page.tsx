@@ -1,6 +1,4 @@
 import React, { Suspense } from 'react'
-import Image from "next/image";
-import Link from 'next/link';
 import Loading from '@/app/[locale]/loading';
 import ProductDetails from '@/app/[locale]/components/productDetails';
 import ProductRelated from '@/app/[locale]/components/productRelated';

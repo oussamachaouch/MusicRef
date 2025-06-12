@@ -13,7 +13,7 @@ const ProductList = async ({locale}: {locale: string}) => {
     <>
         {products.map((product: {id: number,link: string,title: string,description: string, image: string },index: number) => (
           <div key={product.id} className='grid grid-cols-2 gap-4 my-16'>
-            <div className={`flex justify-center items-center ${(index % 2 !== 0) && 'order-last'}`}>
+            <div className={`flex justify-center items-center m-16 ${(index % 2 !== 0) && 'order-last'}`}>
               <div>
                 <p className='font-bold text-2xl m-4'>{product.title}</p>
                 <p className='font-light text-sm text-slate-500 m-4'>{product.description}</p>

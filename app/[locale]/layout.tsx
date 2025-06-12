@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import localFont from "next/font/local";
+// import localFont from "next/font/local";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -9,10 +9,10 @@ import { Locale, routing } from "@/i18n/routing";
 import { getMessages } from "next-intl/server";
 import { NextIntlClientProvider } from "next-intl";
 
-const interr = localFont({
-  src: "./fonts/Inter_28pt-SemiBold.ttf",
-  variable: "--font-inter"
-});
+// const interr = localFont({
+//   src: "./fonts/Inter_28pt-SemiBold.ttf",
+//   variable: "--font-inter"
+// });
 
 export const metadata: Metadata = {
   title: "Golden Albums",

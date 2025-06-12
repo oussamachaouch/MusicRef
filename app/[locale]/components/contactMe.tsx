@@ -2,7 +2,6 @@
 
 import { useTranslations } from 'next-intl';
 import Form from 'next/form'
-import { redirect } from 'next/navigation';
 import React from 'react'
 
 const ContactMe = () => {

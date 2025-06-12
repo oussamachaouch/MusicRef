@@ -1,6 +1,6 @@
 import React from 'react'
 
-const PostDetails = async ({id}: any) => {
+const PostDetails = async ({id}: {id: string}) => {
     const response = await fetch(`${process.env.SERVER_PATH}/${process.env.API_PATH}/posts/${id}`);
     const post = await response.json();
     return (

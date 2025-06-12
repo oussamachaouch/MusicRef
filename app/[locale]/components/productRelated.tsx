@@ -14,7 +14,7 @@ const ProductRelated = async ({id}:{id: string}) => {
     return (
     <>
         <div  className='grid grid-cols-4 gap-8 mt-8'>
-            {products.map((product: {id: number ,artistName: string ,title: string ,description: string ,price: string, image: string},index: number) => (
+            {products.map((product: {id: number ,artistName: string ,title: string ,description: string ,price: string, image: string}) => (
               (product.id !== currentProduct.id && product.artistName === currentProduct.artistName) &&
                 <div key={product.id} className='p-3'>
                     <Link href={`/${locale}/shopModule/shop/${product.id}`} className='h-full grid grid-rows-2 gap-4'>
