@@ -1,10 +1,10 @@
-import React, { Suspense } from 'react'
+import React, { Suspense, use } from 'react'
 import Loading from '@/app/[locale]/loading';
 import ProductDetails from '@/app/[locale]/components/productDetails';
 import ProductRelated from '@/app/[locale]/components/productRelated';
 
-const page = async ({params}:{params: {id:string}}) => {
-  const { id } = await params;
+const Page = ({params}: { params: Promise<{ id: string }> }) => {
+  const { id } = use(params);
   return (
     <>
       <div key={id}>
@@ -22,4 +22,4 @@ const page = async ({params}:{params: {id:string}}) => {
   )
 }
 
-export default page
+export default Page
