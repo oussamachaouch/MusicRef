@@ -2,7 +2,6 @@ import React, { Suspense } from 'react';
 import ProductList from '@/app/[locale]/components/productList';
 import Loading from '@/app/[locale]/loading';
 import { useLocale } from 'next-intl';
-import shopLogo from '@/public/shopLogo.png';
 
 const Page = () => {
   //await new Promise((resolve) => setTimeout(resolve, 12000));
