@@ -7,8 +7,6 @@ import React from 'react'
 const ContactMe = () => {
     const t = useTranslations("About");
     const submit = async (formData: FormData) => {
-        console.log("SERVER_PATH ", process.env.SERVER_PATH);
-        console.log("API_PATH ", process.env.API_PATH);
         const response = await fetch(`${process.env.SERVER_PATH}/${process.env.API_PATH}/sendMail`,{
             method: 'POST',
             body: JSON.stringify({
