@@ -1,4 +1,13 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## Project description.
+
+Discover the greatest musical albums of all time with our cutting-edge app built using Next.js 15. This app leverages the power of Server Components to deliver lightning-fast performance and seamless user experiences. With Internationalization (i18n) powered by next-intl, music lovers from around the world can explore and enjoy content in their preferred language, making the app truly global and accessible.
+
+**Key features include:**
+- Dynamic Server-Side Rendering (SSR).
+- Email Integration.
+- Modern UI.
+- Interactive Experience.
+
 
 ## Getting Started
 
